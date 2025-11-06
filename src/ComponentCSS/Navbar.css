@@ -1,0 +1,41 @@
+/* NAVBAR BASE */
+.custom-navbar {
+  background-color: transparent;
+  transition: background-color 0.4s ease, box-shadow 0.3s ease;
+  padding: 10px 20px;
+  height: 10vh;
+}
+
+.custom-navbar.scrolled {
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* TEXT COLOR CHANGE ON SCROLL */
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+  color: white;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.custom-navbar.scrolled .nav-link,
+.custom-navbar.scrolled .navbar-brand {
+  color: black;
+}
+
+
+/* DROPDOWN */
+.dropdown-menu {
+  background-color: white;
+  border: none;
+  font-size: 1.2rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.dropdown-item {
+  padding: 10px 20px;
+  color: black;
+  transition: background-color 0.3s ease;
+}

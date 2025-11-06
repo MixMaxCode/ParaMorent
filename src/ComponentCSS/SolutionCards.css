@@ -1,0 +1,66 @@
+.solution-head{
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+.solution-card {
+    background-color: #f8f8f8;
+    padding: 30px 20px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.solution-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+    background-color: skyblue;
+}
+
+.solution-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.solution-icon svg {
+    width: 100%;
+    height: auto;
+    fill: none;
+    stroke: #0e5fa3;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.solution-title {
+    color: #333;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.solution-description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.container {
+    padding: 40px 15px;
+}
+
+.mb-4 {
+    margin-bottom: 2rem;
+}
+
+a.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    height: 100%;
+}

@@ -1,0 +1,48 @@
+/* Home Section of About  */
+.home-section{
+    height: 80vh;
+    background-image: url("../../public///Images/about-banner.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    align-content: center;
+}
+.home-section h1{
+    font-size: 60px;
+    color: white;
+    font-weight: bolder;
+}
+.home-section p{
+    color: white;
+    font-size: 20px;
+    margin: auto;
+    max-width: 1500px;
+}
+.home-section .click{
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 15px 30px;
+    max-width: 200px;
+    margin: auto;
+    font-size: larger;
+}
+.home-section .click:hover{
+    color: rgb(25, 93, 147);
+    background-color: white;
+}
+
+/* Details Section  */
+.home-details h1{
+color: rgb(25, 93, 147);
+text-transform: uppercase;
+text-align: center;
+text-decoration: underline;
+font-weight: normal;
+}
+.home-details p{
+    padding-block: 20px;
+    text-align: center;
+    font-size: 22px;
+}

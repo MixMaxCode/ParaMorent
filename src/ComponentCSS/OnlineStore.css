@@ -1,0 +1,75 @@
+/* career Section of About  */
+.online-store{
+    height: 80vh;
+    background-image: url("../../public///Images/ed-banner.jpg");
+    background-position: center;
+    background-size: cover; 
+    text-align: center;
+    align-content: center;
+}
+.online-store  h1{
+    font-size: 60px;
+    color: white;
+    font-weight: bolder;
+}
+.online-store  p{
+    color: white;
+    font-size: 30px;
+    margin: auto;
+    max-width: 1500px;
+}
+.online-store .click{
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 15px 30px;
+    max-width: 200px;
+    margin: auto;
+    font-size: larger;
+}
+.online-store  .click:hover{
+    color: rgb(25, 93, 147);
+    background-color: white;
+}
+
+
+/* Ecoommerce Solutions */
+.online-store-title {
+    font-size: 3rem;
+    color: rgb(25, 84, 128);
+    font-weight: 300;
+    text-transform: uppercase;
+  }
+  
+  .online-subtitle {
+    max-width: 1300px;
+    margin: 0 auto;
+    color: #333;
+    font-size: 1.3rem;
+    line-height: 1.6;
+  }
+  
+  .online-icon {
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  /* Online Store Cards Section  */
+  .online-title {
+    color: rgb(25, 84, 128);
+    font-weight: 500;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+  }
+  .online-desc{
+    font-size: 15px;
+    line-height: 2;
+    max-width: 400px;
+  }
+  /* Technology Platforms Work Cards Section */
+  .technology-head {
+    font-size: 3rem;
+    color: rgb(25, 84, 128);
+    font-weight: 300;
+    text-transform: uppercase;
+  }

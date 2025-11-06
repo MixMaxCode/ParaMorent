@@ -1,0 +1,94 @@
+*{
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Landing Page Section */
+.landing-page{
+    height: 80vh;
+    background-image: url("../../public///Images/banner_1.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    align-content: center;
+}
+.landing-page h1{
+    font-size: 60px;
+    color: white;
+    font-weight: bolder;
+}
+.landing-page p{
+    color: white;
+    font-size: 30px;
+}
+.landing-page .click{
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 15px 30px;
+    max-width: 200px;
+    margin: auto;
+    font-size: larger;
+}
+.landing-page .click:hover{
+    color: rgb(25, 93, 147);
+    background-color: white;
+}
+
+
+.experience-right h4{
+    color: rgb(25, 93, 147);
+    font-weight: bold;
+}
+
+/* Professional Web Development Company  */
+
+.company-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .text-block p {
+    margin: 0;
+    font-size: 35px;
+    font-weight: 500;
+    color: #1f2933; /* Dark grey */
+    line-height: 1.2;
+  }
+  
+  .year {
+    font-size: 120px;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.1); /* Light gray for faded effect */
+  }
+
+  .left-content .detail{
+    line-height: 1.7;
+    text-align: justify;
+    font-size: 16px;
+  }
+
+  .left-content .learn-more{
+    color: black;
+    text-transform: uppercase;
+    border: 2px solid rgb(25, 93, 147);
+    padding: 10px 25px;
+    border-radius: 0;
+  }
+  .left-content .learn-more:hover{
+    color: white;
+    background-color: rgb(25, 93, 147);
+  }
+
+  @media (max-width: 768px) {
+    .company-info {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .year {
+      font-size: 70px;
+    }
+  }
+    
