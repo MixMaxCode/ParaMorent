@@ -1,6 +1,7 @@
 import React from 'react'
 import Quote from "../Component/Quote"
 import "../ComponentCSS/WebDevelopment.css"
+import { Link } from 'react-router-dom';
 
 const WebDevelopment = () => {
   return (
@@ -12,7 +13,7 @@ const WebDevelopment = () => {
       <div className="container-fluid web-section">
         <h1 className='heading'>Custom Web Development</h1>
         <p className='web-details my-5'>High-performing, intuitive and secure web solutions that support business processes and serve users globally.</p>
-        <a href="#" className='click'>Click Here</a>
+        <Link to="#" className='click'>Click Here</Link>
       </div>
 
 

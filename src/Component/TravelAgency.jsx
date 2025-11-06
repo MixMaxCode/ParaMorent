@@ -1,6 +1,7 @@
 import React from 'react'
 import Quote from "../Component/Quote"
 import "../ComponentCSS/TravelAgency.css"
+import { Link } from 'react-router-dom';
 const TravelAgency = () => {
   return (
     <>
@@ -10,7 +11,7 @@ const TravelAgency = () => {
       <div className="container-fluid travel-section">
         <h1 className='heading'>Travel Agency</h1>
         <p className='travel-details my-5'>Creating a revolution in the travel industry by integration of API with sabre. </p>
-        <a href="#" className='click'>Click Here</a>
+        <Link to="#" className='click'>Click Here</Link>
       </div>
 
       {/* Details Section  */}
